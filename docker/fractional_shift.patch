@@ -1,0 +1,11 @@
+--- a/Scripts/CAN.py
++++ b/Scripts/CAN.py
+@@ -195,7 +195,7 @@
+             
+             frac = delta % 1
+             if frac == 0.0:
+-                M_new=M
++                M_new += M
+                 continue
+             
+             shift= 1 if delta > 0 else -1
