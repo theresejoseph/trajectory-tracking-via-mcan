@@ -1,0 +1,14 @@
+# Versions of the paper's period (2023), Python 3.10
+numpy==1.23.5
+scipy==1.10.1
+pandas==1.5.3
+matplotlib==3.7.1
+tqdm==4.65.0
+Pillow==9.5.0
+# Scripts/SimpleGA_multiscale_dynamics.py (plot styles)
+SciencePlots==2.0.1
+# Scripts/TestEnvironmentPathPlanning.py (vehicle simulator)
+opencv-python-headless==4.7.0.72
+roboticstoolbox-python==1.0.3
+spatialmath-python==1.0.5
+easy-trilateration==0.1.4
